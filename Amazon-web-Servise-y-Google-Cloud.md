@@ -62,7 +62,7 @@ Google Cloud consiste en un conjunto de recursos físicos, como computadoras y u
 
 Esta distribución de los recursos brinda varios beneficios, que incluyen redundancia en caso de fallas y menor latencia, ya que los recursos se encuentran más cerca de los clientes. La distribución también presenta algunas reglas sobre cómo se pueden usar los recursos en conjunto.
 
-### Beneficios de Google Cloud
+## Beneficios de Google Cloud
 Google Cloud (2016) afirma que:
 
 
@@ -77,7 +77,7 @@ Google Cloud (2016) afirma que:
 
 * **Accede a soluciones personalizadas para tu sector. -** Google Cloud permite impulsar la transformación empresarial para algunas de las principales empresas manufactureras, de venta minorista, servicios financieros, medios de comunicación, videojuegos, entretenimiento, telecomunicaciones, salud y del sector público. Google Cloud se asocia con los clientes a fin de compilar soluciones personalizadas para abordar sus desafíos más complejos.
 
-### Servicios de Google Cloud
+## Servicios de Google Cloud
 
 * Procesamiento y hosting
 * Almacenamiento
