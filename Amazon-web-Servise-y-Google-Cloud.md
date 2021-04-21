@@ -17,3 +17,50 @@ Linares (2016) aclara que los beneficios de utilizar AWS son:
 
 1. **Agilidad y elasticidad instantánea:** Proporciona una infraestructura global y masiva en la cloud que permite innovar, experimentar e iterar con rapidez. En lugar de esperar el aprovisionamiento de hardware durante semanas o meses, las organizaciones pueden implementar al instante nuevas aplicaciones desplegando nuevos servidores en segundos, aumentar su escala al instante cuando crezca su carga de trabajo o reducirla en función de algunos parámetros, los cuales pueden ser por el número de usuarios conectados, carga de CPU, uso de memoria… Independientemente de si necesita un servidor virtual o miles de ellos, de que se necesiten para unas pocas horas o 24/7. Solo hay que pagar por lo que se utilice
 
+1. **Accesibilidad y flexibilidad:** Es una plataforma independiente del lenguaje y del sistema operativo. Solo hay determinar la plataforma de desarrollo o el modelo de programación que tenga más sentido para el negocio de la empresa. De este modo, se puede elegir qué servicios utilizar, ya sea uno o varios de ellos, y cómo emplearlos. Esta flexibilidad permite centrarse en la innovación y no en la infraestructura.
+
+
+1. **Seguridad:** es una plataforma tecnológica segura y duradera que cuenta con certificaciones y auditorías reconocidas en el sector: PCI DSS nivel 1, ISO 27001, FISMA Moderate, FedRAMP, HIPAA y SOC 1 (conocida previamente con el nombre SAS 70 y/o SSAE 16) e informes de la auditoría de SOC 2. La seguridad en la nube está reconocida como mejor que la de una instalación física. Las certificaciones y acreditaciones, el cifrado de datos en reposo y en tránsito, los módulos de seguridad hardware y una fuerte seguridad física contribuyen a crear un modo más seguro de administrar la infraestructura de TI de su negocio.
+
+1. **Visibilidad de la conformidad:** controlar, auditar y administrar la identidad, la configuración y el uso son elementos cruciales para el paisaje actual de las infraestructuras de TI. Con la nube de AWS estas capacidades vienen integradas en una plataforma que le ayuda a satisfacer los requisitos de conformidad, gobernanza y normativa.
+
+1. **Capacidades híbridas:** la elección para una empresa entre una inversión existente en infraestructura y trasladarse a la nube no es todo o nada. Las características profundas, la conectividad dedicada, la identidad federada y las herramientas integradas permiten ejecutar aplicaciones "híbridas" en servicios en la nube y en las instalaciones. AWS ayuda a implementar una estrategia híbrida bien diseñada, sin necesidad de nuevas y costosas inversiones en hardware y software bajo demanda, para simplificar las operaciones y alcanzar los objetivos empresariales con mayor facilidad.
+
+## Herramientas de Amazon Web Services
+
+En la actualidad muchas plataformas de computación en la nube ofrecen diversas herramientas y servicios, para que así se pueda crear todo un entorno de computación en una misma nube. Los servicios de AWS están preparados tanto para entidades autónomas, como también para pequeñas y medianas empresas o grandes corporaciones, ya que existen posibilidades para escalar las instancias o el almacenamiento según su empresa vaya también creciendo. tic.PORTAL (2017)
+
+
+tic.PORTAL (2017) afirma que Amazon Web Services ofrece herramientas en las siguientes categorías:
+
+**Cloud computing:** todo lo necesario para la creación de instancias y el mantenimiento o el escalado de las mismas. Amazon EC2 es el rey indiscutible dentro de los servicios de computación en la nube de Amazon.
+
+**Bases de datos:** distintos tipos de bases de datos pueden permanecer en la nube mediante el servicio Amazon RDS, que incluye distintos tipos a elegir MySQL, PosgreSQL, Oracle, SQL Server y Amazon Aurora, o Amazon DynamoDB para NoSQL.
+
+
+**Creación de redes virtuales:** permite la creación de redes privadas virtuales a través de la nube, gracias principalmente al servicio Amazon VPC.
+Aplicaciones empresariales: Amazon WorkMail es el servicio de correo empresarial que ofrece Amazon, al que pueden unirse otros servicios como Amazon WorkDocs y Amazon WorkSpaces.
+
+
+**Almacenamiento y gestores de contenido:** tipos de almacenamiento diferentes, tanto para archivos con acceso regular, poco frecuente o incluso como archivo. Amazon S3 es el servicio principal, aunque complementan la oferta otros como Amazon Glacier o Amazon EBS.
+Inteligencia de negocios o Business Intelligence (BI): sistemas para análisis de datos empresariales a gran escala y otros servicios para la gestión de flujos de datos.
+
+
+**Gestión de aplicaciones móviles:** herramientas como Amazon Mobile Hub permiten la gestión, creación, testeo y mantenimiento de aplicaciones móviles a través de la nube.
+
+
+**Internet de las cosas (Internet of Things, IoT):** para establecer conexiones y análisis de todos los dispositivos conectados a internet y los datos recogidos por los mismos.
+
+
+**Herramientas para desarrolladores:** para almacenar código, implementarlo automáticamente o incluso publicar software mediante un sistema de entrega continua.
+
+
+**Seguridad y control de acceso:** se pueden establecer autenticaciones en varios pasos para poder proteger el acceso a sus sistemas internos, ya estén en la nube o instalados de forma local en sus instalaciones.
+
+## Google Cloud
+
+
+
+
+
+
