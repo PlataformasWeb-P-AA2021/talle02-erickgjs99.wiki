@@ -1,4 +1,4 @@
-
+1. 
 ## Introducción
 
 Antes de nosotros adentrarnos a lo que es la computación en la nube debemos que saber que la nube no es un lugar, sino un método de gestión de recursos de TI que sustituye las máquinas locales y los centros de datos privados con infraestructura virtual. En el modelo de computación en la nube, los usuarios acceden a los recursos virtuales de computación, red y almacenamiento que están disponibles en línea a través de un proveedor remoto. Estos recursos se pueden aprovisionar de manera instantánea, lo que es particularmente útil para las empresas que necesitan escalar verticalmente su infraestructura o reducirla rápidamente en respuesta a una demanda fluctuante. HPE (2018)
@@ -15,5 +15,5 @@ Linares (2016) aclara que los beneficios de utilizar AWS son:
 1. **Bajo coste:** ofrece precios bajos según el uso, sin gastos anticipados ni compromisos a largo plazo. Las empresas pueden construir y administrar una infraestructura global a escala y haciéndoles partícipes del ahorro de costes con precios inferiores. Así, gracias a la eficacia de AWS en escala y experiencia se han podido reducir los precios en 62 ocasiones desde el 2006.
 
 
-
+1. **Agilidad y elasticidad instantánea:**Proporciona una infraestructura global y masiva en la cloud que permite innovar, experimentar e iterar con rapidez. En lugar de esperar el aprovisionamiento de hardware durante semanas o meses, las organizaciones pueden implementar al instante nuevas aplicaciones desplegando nuevos servidores en segundos, aumentar su escala al instante cuando crezca su carga de trabajo o reducirla en función de algunos parámetros, los cuales pueden ser por el número de usuarios conectados, carga de CPU, uso de memoria… Independientemente de si necesita un servidor virtual o miles de ellos, de que se necesiten para unas pocas horas o 24/7. Solo hay que pagar por lo que se utilice
 
