@@ -33,33 +33,69 @@ En la actualidad muchas plataformas de computación en la nube ofrecen diversas 
 
 tic.PORTAL (2017) afirma que Amazon Web Services ofrece herramientas en las siguientes categorías:
 
-**Cloud computing:** todo lo necesario para la creación de instancias y el mantenimiento o el escalado de las mismas. Amazon EC2 es el rey indiscutible dentro de los servicios de computación en la nube de Amazon.
+* **Cloud computing:** todo lo necesario para la creación de instancias y el mantenimiento o el escalado de las mismas. Amazon EC2 es el rey indiscutible dentro de los servicios de computación en la nube de Amazon.
 
-**Bases de datos:** distintos tipos de bases de datos pueden permanecer en la nube mediante el servicio Amazon RDS, que incluye distintos tipos a elegir MySQL, PosgreSQL, Oracle, SQL Server y Amazon Aurora, o Amazon DynamoDB para NoSQL.
+* **Bases de datos:** distintos tipos de bases de datos pueden permanecer en la nube mediante el servicio Amazon RDS, que incluye distintos tipos a elegir MySQL, PosgreSQL, Oracle, SQL Server y Amazon Aurora, o Amazon DynamoDB para NoSQL.
 
 
-**Creación de redes virtuales:** permite la creación de redes privadas virtuales a través de la nube, gracias principalmente al servicio Amazon VPC.
+* **Creación de redes virtuales:** permite la creación de redes privadas virtuales a través de la nube, gracias principalmente al servicio Amazon VPC.
 Aplicaciones empresariales: Amazon WorkMail es el servicio de correo empresarial que ofrece Amazon, al que pueden unirse otros servicios como Amazon WorkDocs y Amazon WorkSpaces.
 
 
-**Almacenamiento y gestores de contenido:** tipos de almacenamiento diferentes, tanto para archivos con acceso regular, poco frecuente o incluso como archivo. Amazon S3 es el servicio principal, aunque complementan la oferta otros como Amazon Glacier o Amazon EBS.
+* **Almacenamiento y gestores de contenido:** tipos de almacenamiento diferentes, tanto para archivos con acceso regular, poco frecuente o incluso como archivo. Amazon S3 es el servicio principal, aunque complementan la oferta otros como Amazon Glacier o Amazon EBS.
 Inteligencia de negocios o Business Intelligence (BI): sistemas para análisis de datos empresariales a gran escala y otros servicios para la gestión de flujos de datos.
 
 
-**Gestión de aplicaciones móviles:** herramientas como Amazon Mobile Hub permiten la gestión, creación, testeo y mantenimiento de aplicaciones móviles a través de la nube.
+* **Gestión de aplicaciones móviles:** herramientas como Amazon Mobile Hub permiten la gestión, creación, testeo y mantenimiento de aplicaciones móviles a través de la nube.
 
 
-**Internet de las cosas (Internet of Things, IoT):** para establecer conexiones y análisis de todos los dispositivos conectados a internet y los datos recogidos por los mismos.
+* **Internet de las cosas (Internet of Things, IoT):** para establecer conexiones y análisis de todos los dispositivos conectados a internet y los datos recogidos por los mismos.
 
 
-**Herramientas para desarrolladores:** para almacenar código, implementarlo automáticamente o incluso publicar software mediante un sistema de entrega continua.
+* **Herramientas para desarrolladores:** para almacenar código, implementarlo automáticamente o incluso publicar software mediante un sistema de entrega continua.
 
 
-**Seguridad y control de acceso:** se pueden establecer autenticaciones en varios pasos para poder proteger el acceso a sus sistemas internos, ya estén en la nube o instalados de forma local en sus instalaciones.
+* **Seguridad y control de acceso:** se pueden establecer autenticaciones en varios pasos para poder proteger el acceso a sus sistemas internos, ya estén en la nube o instalados de forma local en sus instalaciones.
 
 ## Google Cloud
+Google (2015) afirma que:
+
+Google Cloud consiste en un conjunto de recursos físicos, como computadoras y unidades de disco duro, y recursos virtuales, como máquinas virtuales (VM), que se encuentran en los centros de datos de Google en todo el mundo. Cada centro de datos está ubicado en una región, específicamente en Asia, Australia, Europa, América del Norte y América del Sur. Cada región es una colección de zonas aisladas entre sí dentro de cada región. Estas zonas se identifican mediante nombres que combinan una letra identificadora con el nombre de la región. Por ejemplo, la zona a en la región de Asia Oriental se llama asia-east1-a.
 
 
+Esta distribución de los recursos brinda varios beneficios, que incluyen redundancia en caso de fallas y menor latencia, ya que los recursos se encuentran más cerca de los clientes. La distribución también presenta algunas reglas sobre cómo se pueden usar los recursos en conjunto.
+
+### Beneficios de Google Cloud
+Google Cloud (2016) afirma que:
+
+
+* **Ejecuta tus aplicaciones donde sea que las necesites. -** Evita depender de un solo proveedor gracias al compromiso de Google Cloud con el código abierto, el uso de múltiples nubes y la utilización de nubes híbridas, lo cual te permite aprovechar tus datos y ejecutar aplicaciones en cualquier nube o entorno.
+
+
+* **Usa la plataforma de datos líder para tomar decisiones más inteligentes. -** Maximiza las estadísticas de tus datos con el aprendizaje automático y las capacidades de estadísticas avanzadas de Google Cloud. Nuestra plataforma de aprendizaje automático y análisis de datos sin servidores te ayuda a automatizar procesos, hacer predicciones inteligentes y optimizar tanto la administración como las operaciones.
+
+
+* **Realiza operaciones con confianza gracias a las herramientas de seguridad avanzadas. -** Google Cloud protege a los clientes, los datos, la infraestructura y las aplicaciones de actividades fraudulentas, spam y abusos con los mismos servicios de infraestructura y seguridad que usa Google. Las herramientas de redes, el almacenamiento de datos y los servicios de procesamiento de Google Cloud proporcionan encriptación de datos en reposo, en tránsito y en uso. Las herramientas de seguridad avanzada respaldan el cumplimiento y la confidencialidad de los datos.
+
+
+* **Accede a soluciones personalizadas para tu sector. -** Google Cloud permite impulsar la transformación empresarial para algunas de las principales empresas manufactureras, de venta minorista, servicios financieros, medios de comunicación, videojuegos, entretenimiento, telecomunicaciones, salud y del sector público. Google Cloud se asocia con los clientes a fin de compilar soluciones personalizadas para abordar sus desafíos más complejos.
+
+### Servicios de Google Cloud
+
+* Procesamiento y hosting
+* Almacenamiento
+* Bases de datos
+* Herramientas de redes
+* Macrodatos
+* Aprendizaje automático
+
+## Bibliografía
+
+* HPE. (2018). COMPUTACIÓN EN LA NUBE. Recuperado de https://www.hpe.com/mx/es/what-is/cloud-computing.html
+* Linares, J. (2016). Introducción a Amazon Web Services. Recuperado de https://www2.deloitte.com/es/es/pages/technology/articles/introduccion-a-amazon-web-services.html
+* tic.PORTAL (2017). Amazon Web Services. Recuperado de https://www.ticportal.es/temas/cloud-computing/amazon-web-services
+* Google Cloud. (2016). Ventajas de Google Cloud. Recuperado de https://cloud.google.com/why-google-cloud/?hl=es-419
+* Google. (2015). Descripción general de Google Cloud. Recuperado de https://cloud.google.com/docs/overview?hl=es
 
 
 
