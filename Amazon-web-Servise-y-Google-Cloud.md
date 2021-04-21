@@ -1,0 +1,4 @@
+
+## Introducción
+
+Antes de nosotros adentrarnos a lo que es la computación en la nube debemos que saber que la nube no es un lugar, sino un método de gestión de recursos de TI que sustituye las máquinas locales y los centros de datos privados con infraestructura virtual. En el modelo de computación en la nube, los usuarios acceden a los recursos virtuales de computación, red y almacenamiento que están disponibles en línea a través de un proveedor remoto. Estos recursos se pueden aprovisionar de manera instantánea, lo que es particularmente útil para las empresas que necesitan escalar verticalmente su infraestructura o reducirla rápidamente en respuesta a una demanda fluctuante. HPE (2018)
