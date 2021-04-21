@@ -5,7 +5,7 @@ tic.PORTAL (2017) afirma que :
 
 Amazon Web Services, también conocida como AWS, es un conjunto de herramientas y servicios de cloud computing de Amazon. Este servicio se lanzó oficialmente en 2006 y para junio de 2007 AWS ya contaba con una base de usuarios de aproximadamente 180 mil personas. Entre las empresas que la utilizan se encuentran algunas como Reddit, Foursquare, Pinterest, Netflix, la NASA o la CIA, y algunas españolas como Mapfre, el FC Barcelona o Interflora.
 
-### Beneficios de Amazon Web Services
+## Beneficios de Amazon Web Services
 
 Linares (2016) aclara que los beneficios de utilizar AWS son:
 
